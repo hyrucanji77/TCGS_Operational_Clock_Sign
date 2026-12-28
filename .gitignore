@@ -1,0 +1,26 @@
+# Local Python runtime and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Manuscript sources, project archives and TeX build products
+*.[tT][eE][xX]
+*.bib
+*.cls
+*.sty
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.[zZ][iI][pP]
+
+# Local operating system metadata
+.DS_Store
+Thumbs.db
