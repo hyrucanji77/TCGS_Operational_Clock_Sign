@@ -1,0 +1,33 @@
+Python 3.12.16, NumPy 2.3.5, decimal precision 70
+Table 1. eta, normalized response at z=1, inertia at reference
+-1 0.60653 (1, 3, 0)
+0 1.00000 (1, 0, 3)
+1 1.64872 (4, 0, 0)
+Table 2. a, r(0.1), centered contrast at epsilon=0.001, limit
+0.5 0.997667790 -0.4999961 -0.5
+1 1.000006069 0.0000001 0
+2 1.001244591 0.2499999 0.25
+Inertia, Schur complement, inverse ordering and radial curvature checks passed.
+Metric residual, common action and three-level closure checks passed.
+Six-direction test: lambda_max=-0.500000, 4b=0.016060.
+64 vertices: C6=(3+sqrt(73))/4=2.886000936329, b=0.004015, C6*b=0.011587293759.
+Signed heights for two lateral displacements at each of three marks passed.
+Side-8 tetrahedral controls: squared heights -1 and +1, all faces positive.
+Homogeneous twin paths and Newtonian equal- and unequal-mass controls passed.
+Zero and calibrated nonzero common actions and branch energy relations passed.
+Composite action and normalized momenta passed.
+Shared and mismatched reference rates, perturbed identity and operator-norm margin passed.
+Table 2 audit: a, D2(Wg/eg), D2(We/ee), D2q, D2C (coefficients of I)
+Leading fourth-order common term for a=1/2 agrees with -15/8.
+0.5 -0.500000 -0.500000 -0.500000 0.000000
+1 -0.500000 -0.250000 0.000000 -0.500000
+2 -0.500000 -0.125000 0.250000 -0.750000
+Spectral bound: shared rates, energy shifts and sharp finite gap passed.
+Ladder examples: equal masses, strict concavity and partial degeneracy passed.
+Equation (42) passed at the Taylor bound and all four error corners.
+Harmonic velocity: quadratic fractional shift and fourth-order remainder passed.
+Rows = uniform length, columns = uniform squared length. Index 1 means (3,1,0).
+[[ 87394  59176]
+ [158369 695061]]
+Paired difference = 9.9193 percentage points, SE = 0.04557477 points.
+Checks completed.
